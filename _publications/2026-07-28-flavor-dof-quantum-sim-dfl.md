@@ -4,6 +4,7 @@ collection: publications
 category: "preprint"
 permalink: /publication/2026-07-28-flavor-dof-quantum-sim-dfl
 date: 2026-07-28
+og_image: flavor_dfl_abstract.svg
 venue: 'arXiv'
 paperurl: 'https://arxiv.org/abs/2607.26156'
 citation: 'Yizhuo Tian, Jared Jeyaretnam, Tanmay Bhore, Zlatko Papić, Jad C. Halimeh, &quot;Role of flavor degrees of freedom in quantum simulations of disorder-free localization.&quot; arXiv:2607.26156 [quant-ph]'

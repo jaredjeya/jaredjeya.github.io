@@ -4,6 +4,7 @@ collection: publications
 category: "preprint"
 permalink: /publication/2026-05-08-quantum-trajectory-2d-ness-trapped-ion
 date: 2026-05-08
+og_image: quantinuum-2d-driven.svg
 venue: 'arXiv'
 paperurl: 'https://arxiv.org/abs/2605.08350'
 citation: 'Anna Dalmasso, Arash Jafarizadeh, Julian Boesl, Jared Jeyaretnam, Sheng-Hsuan Lin, Andrew G. Green, Frank Pollmann, Michael Knap, Juan P. Garrahan, Henrik Dreyer, Adam Gammon-Smith, &quot;Quantum trajectory simulation of two-dimensional non-equilibrium steady states with a trapped ion quantum processor.&quot; arXiv:2605.08350 [quant-ph]'

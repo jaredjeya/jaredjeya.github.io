@@ -4,6 +4,7 @@ collection: publications
 category: "preprint"
 permalink: /publication/2026-03-27-ergodicity-breaking-mps-effective-ham
 date: 2026-03-27
+og_image: EffHam_GraphicalAbstract.svg
 venue: 'arXiv'
 paperurl: 'https://arxiv.org/abs/2603.26870'
 citation: 'Andrew Hallam, Jared Jeyaretnam, Zlatko Papic, &quot;Ergodicity breaking in matrix-product-state effective Hamiltonians.&quot; arXiv:2603.26870 [cond-mat.str-el]'
