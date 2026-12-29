@@ -7,11 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I am interested in non-equilibrium quantum many-body physics -- in particular, ergodicity breaking (where matter taken out of equilibrium fails to thermalise), such as when strong quenched disorder is applied to an interacting system to localise it.
-I have also recently been studying fragmentation in lattice gauge theories and tensor network methods.
-At Nottingham, where I work jointly with [Adam Gammon-Smith](https://adamsmith-physics.github.io/index.html) and [Juan P. Garrahan](https://jpgarrahan.github.io/About.html), I have been taking these themes and combining them with a quantum circuit perspective -- for example, studying metastable states in a driven system we simulated on a trapped-ion quantum processor.
+At Pasqal, I work on developing digital quantum algorithms for quantum simulation on neutral-atom quantum computers.
+This hardware supports both analog operation, which directly uses the atoms' natural interactions to implement a target Hamiltonian, and digital operation, where computations are built from discrete quantum gates.
+The digital approach is _universal_, so in principle it can simulate models beyond those the hardware realises natively, and it further provides a path towards fault-tolerant quantum computing, which will allow us to study systems inaccessible to classical simulation methods.
 
-<!-- [Bruno Bertini](https://www.birmingham.ac.uk/staff/profiles/physics/bertini-bruno), and [Igor Lesanovsky](https://www.nottingham.ac.uk/physics/people/igor.lesanovsky) -->
+Digital quantum simulation connects closely with my academic background in non-equilibrium quantum many-body physics.
+As a postdoc at Nottingham and Leeds, and during my PhD at UCL, I focused on situations in which matter taken out of equilibrium fails to thermalise ("ergodicity breaking"), such as when strong quenched disorder is applied to an interacting system to localise it.
+I have also studied fragmentation in lattice gauge theories and tensor network methods.
+Most recently, at Nottingham, I studied steady and metastable states of a dissipative system, which we realised on a trapped-ion quantum processor.
 
 ## [Publications](/publications/)
 
@@ -34,17 +37,20 @@ At Nottingham, where I work jointly with [Adam Gammon-Smith](https://adamsmith-p
 : [Phys. Rev. B **104**, 014424 (2021)](https://doi.org/10.1103/physrevb.104.014424)
 
 ## [Employment](/cv-json/)
-**2025 - present**: Postdoc, University of Nottingham  
+**2026--present**: Quantum algorithms developer, Pasqal
+: Developing digital quantum algorithms for quantum simulation on neutral-atom quantum computers
+
+**2025--2026**: Postdoc, University of Nottingham  
 :  Working with [Dr. Adam Gammon-Smith](https://adamsmith-physics.github.io/index.html) and [Prof. Juan P. Garrahan](https://jpgarrahan.github.io/About.html) on quantum circuits and non-equilibrium quantum many-body physics.
 
-**2023 - 2025**: Postdoc, University of Leeds  
+**2023--2025**: Postdoc, University of Leeds  
 :  Working with [Prof. Zlatko Papic](https://theory.leeds.ac.uk/zlatko-papic/) on lattice gauge theories and many-body localisation
 
 ## [Education](/cv-json/)
-**2019 - 2023**: PhD, University College London
+**2019--2023**: PhD, University College London
 :  **Thesis**: *Ergodicity breaking and stabilisation of quantum order*
 :  **Supervisor**: [Prof. Arijeet Pal](https://www.ucl.ac.uk/physics-astronomy/people/iris-profile-arijeet-pal)
 
-**2015 - 2019**: MSci., University of Cambridge
+**2015--2019**: MSci., University of Cambridge
 : Achieved a **high first** in all four years, including top first in Part II, for which I was awarded the Hartree & Clerk Maxwell Prize and the Ver Heyden de Lancey Prize.
 

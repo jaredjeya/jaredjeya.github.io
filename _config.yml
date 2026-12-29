@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Dr Jared Jeyaretnam"
 title_separator          : "-"
 name                     : &name "Dr Jared Jeyaretnam"
-description              : &description "Postdoc in quantum many-body physics at the University of Nottingham"
+description              : &description "Digital quantum algorithms developer at Pasqal"
 url                      : https://jaredjeya.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jaredjeya/jaredjeya.github.io"
@@ -25,11 +25,11 @@ author:
   avatar           : "jared_profile.jpeg"
   name             : "Jared Jeyaretnam"
   pronouns         : "he/him/his" # example: "she/her"  
-  bio              : "Postdoc in quantum many-body physics at the University of Nottingham"
-  location         : "Nottingham, UK"
-  employer         : "Uni of Nottingham"
+  bio              : "Digital quantum algorithms developer at Pasqal"
+  location         : "Paris, France"
+  employer         : "Pasqal"
   uri              : # URL
-  email            : "jared.jeyaretnam@nottingham.ac.uk" 
+  email            : "jared.jeyaretnam@pasqal.com" 
 
   # Academic websites
   academia         : # URL

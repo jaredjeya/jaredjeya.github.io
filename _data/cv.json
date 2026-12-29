@@ -1,14 +1,14 @@
 {
   "basics": {
     "name": "Dr Jared Jeyaretnam",
-    "email": "jared.jeyaretnam@nottingham.ac.uk",
+    "email": "jared.jeyaretnam@pasqal.com",
     "website": "https://jaredjeya.github.io",
-    "summary": "I am a Research Fellow at the University of Nottingham, where I work on non-equilbrium quantum-many body dynamics, with a particular interest in circuit-based approaches. I previously completed my PhD at University College London before undertaking a postdoc at the University of Leeds.",
+    "summary": "I am a quantum algorithms developer at Pasqal, where I work on developing digital quantum algorithms for quantum simulation on neutral-atom quantum computers. I previously completed my PhD at University College London before undertaking postdocs at the University of Leeds and the University of Nottingham, where I worked on non-equilibrium quantum many-body physics.",
     "location": {
-      "address": "University of Nottingham",
+      "address": "Pasqal",
       "postalCode": "",
-      "city": "Nottingham",
-      "countryCode": "UK"
+      "city": "Paris",
+      "countryCode": "FR"
     },
     "profiles": [
       {
@@ -39,18 +39,27 @@
   },
   "work": [
     {
+      "company": "Pasqal, France",
+      "position": "Quantum Algorithms Developer",
+      "website": "https://www.pasqal.com",
+      "startDate": "2026",
+      "endDate": "present",
+      "summary": "Developing digital quantum algorithms for quantum simulation on neutral-atom quantum computers.",
+      "highlights": []
+    },
+    {
       "company": "University of Nottingham, UK",
       "position": "Research Fellow",
       "website": "https://www.nottingham.ac.uk",
       "startDate": "2025",
-      "endDate": "present",
-      "summary": "Jointly supervised by Adam Gammon-Smith, Juan P. Garrahan, Bruno Bertini, and Igor Lesanovsky. I work on non-equilbrium quantum-many body dynamics, with a particular interest in quantum information, tensor networks, and quantum circuits.",
+      "endDate": "2026",
+      "summary": "Jointly supervised by Adam Gammon-Smith and Juan P. Garrahan. I worked on non-equilibrium quantum many-body dynamics, with a particular interest in quantum information, tensor networks, and quantum circuits.",
       "highlights": []
     },
     {
       "company": "University of Leeds, UK",
       "position": "Research Fellow",
-      "website": "https://www.ucl.ac.uk",
+      "website": "https://www.leeds.ac.uk",
       "startDate": "2023",
       "endDate": "2025",
       "summary": "Working with Zlatko Papic and the Theory Group, I researched ergodicity-breaking phenomena such as Hilbert space fragmentation in lattice gauge theories and many-body localisation, using diverse numerical techniques such as exact diagonalisation, tensor networks, perturbation theory, Clifford circuits, and the real-space renormalisation group.",
@@ -190,14 +199,6 @@
       "event": "Localisation: Emergent Trends and Novel Platforms",
       "date": "2024-09-01",
       "location": "MPI-PKS, Dresden",
-      "description": ""
-    },
-    {
-      "type": "Poster",
-      "name": "Quantum Circuit Analysis of an MBL phase transition",
-      "event": "International Quantum Tensor Network",
-      "date": "2024-01-01",
-      "location": "Glasgow",
       "description": ""
     },
     {
