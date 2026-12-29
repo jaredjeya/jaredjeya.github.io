@@ -1,0 +1,3 @@
+# Overrides for running the site locally in Docker (see docker-compose.yaml).
+# Not used by GitHub Pages.
+url: http://localhost:4000

@@ -4,11 +4,64 @@ This is an academic personal website for Dr Jared Jeyaretnam, built on the [Acad
 
 ## Development Environment
 
-The site runs in a **dev container** (Docker). Jekyll serves at `http://localhost:4000` with live-reload enabled.
+The site runs in a **dev container** (Docker), defined by [`Dockerfile`](Dockerfile) and [`docker-compose.yaml`](docker-compose.yaml). Jekyll serves at `http://localhost:4000`; saving a file rebuilds the site and refreshes the browser automatically.
+
+Start it in one of two ways:
+
+- **VS Code**: run "Dev Containers: Reopen in Container" from the command palette (F1). After changing the `Dockerfile` or `Gemfile`, run "Dev Containers: Rebuild Container". The container's VS Code settings are in [`.devcontainer/devcontainer.json`](.devcontainer/devcontainer.json).
+- **Terminal**: use these commands from the repository root:
+
+```bash
+docker compose up -d                  # Start (add --build after changing the Dockerfile or Gemfile)
+docker compose logs -f                # Follow Jekyll's output
+docker compose restart                # Restart Jekyll
+docker compose down                   # Stop
+```
 
 - **Content changes** (posts, publications, talks, pages): live-reload handles rebuilds automatically.
-- **Template/layout/include changes**: require restarting the Jekyll server: `jekyll serve -l -H localhost`
+- **Template/layout/include changes**: require restarting the Jekyll server: `docker compose restart` on the host, or `jekyll serve -l -H localhost` in a VS Code container terminal (see below).
 - **`_config.yml` changes**: always require a full server restart — Jekyll does not reload this file automatically.
+
+### Local URL
+
+[`_config.docker.yml`](_config.docker.yml) sets the site URL to `http://localhost:4000` for local use only. It only takes effect because the startup command in `docker-compose.yaml` sets `JEKYLL_ENV` to something other than `development`: in that mode, Jekyll uses the bind address (`http://0.0.0.0:4000`) as the site URL, and browsers then block the fonts.
+
+### Running Jekyll by hand in the VS Code container
+
+`jekyll serve -l -H localhost` gives the correct `http://localhost:4000` URLs without the extra config file, because `JEKYLL_ENV` is set only for the startup command, not for the whole container. Two caveats:
+
+- It fails with "port is in use" while another Jekyll server, including the one started automatically by `docker-compose.yaml`, is running in the container. Stopping the automatic server also stops the container.
+- It is only reachable from the host through VS Code's port forwarding, not through the ports published by `docker-compose.yaml`.
+
+### Without Docker Desktop (Colima)
+
+If Docker isn't available on a Mac (e.g. because Docker Desktop needs a paid licence for professional use at larger companies), use [Colima](https://github.com/abiosoft/colima), which is open source. Install it once:
+
+```bash
+brew install colima docker docker-compose docker-buildx
+```
+
+Then add this to `~/.docker/config.json` (create the file if needed) so that `docker compose` is found:
+
+```json
+{
+  "cliPluginsExtraDirs": ["/opt/homebrew/lib/docker/cli-plugins"]
+}
+```
+
+Start Colima before opening the VS Code container or using the `docker compose` commands above:
+
+```bash
+colima start --mount-inotify          # First time; later, `colima start` is enough
+colima stop                           # When finished
+```
+
+- `--mount-inotify` passes file changes on to the container. Without it, saving a file does not trigger a rebuild. `touch` alone doesn't trigger one either; the file must actually be written.
+- Colima doesn't start at login, so run `colima start` again after a reboot.
+
+### Ruby version
+
+The `Dockerfile` only affects local development. GitHub Pages builds the live site from `master` with its own Ruby and gem versions, listed at <https://pages.github.com/versions/>. Keep the `Dockerfile` on the same Ruby minor version (currently 3.3) where possible.
 
 ## Content Collections
 
@@ -89,7 +142,7 @@ Relevant files:
 
 ## CV Data
 
-The CV page is driven by [`_data/cv.json`](_data/cv.json), a JSON Resume-compatible file containing work history, education, publications, presentations, and teaching. Edits to this file are reflected on the website CV at `/cv/`. The PDF version of the CV is supplied separately and is not generated from this file.
+The CV page is driven by [`_data/cv.json`](_data/cv.json), a JSON Resume-compatible file containing work history, education, publications, presentations, and teaching. Edits to this file are reflected on the website CV at `/cv-json/`. The PDF version of the CV is supplied separately and is not generated from this file.
 
 ## Site Configuration
 

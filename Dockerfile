@@ -1,5 +1,5 @@
 # Base image: Ruby with necessary dependencies for Jekyll
-FROM ruby:3.2
+FROM ruby:3.3
 
 # Install dependencies
 RUN apt-get update && apt-get install -y \
@@ -10,7 +10,7 @@ RUN apt-get update && apt-get install -y \
 
 # Create a non-root user with UID 1000
 RUN groupadd -g 1000 vscode && \
-    useradd -m -u 1000 -g vscode vscode
+    useradd -m -u 1000 -g vscode -s /bin/bash vscode
 
 # Set the working directory
 WORKDIR /usr/src/app

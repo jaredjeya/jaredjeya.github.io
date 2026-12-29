@@ -3,6 +3,11 @@ services:
     image: jekyll-site
     build: .
     volumes: [ .:/usr/src/app ]
-    ports: [ 4000:4000 ]
+    # 4000: website, 35729: LiveReload (automatic browser refresh)
+    ports: [ 4000:4000, 35729:35729 ]
     user: 1000:1000
-    command: jekyll serve -l -H 0.0.0.0 -w
+    # In the "development" environment (the default), Jekyll replaces the site URL with the
+    # bind address (http://0.0.0.0:4000), which breaks fonts and links. Any other name keeps
+    # the URL from _config.docker.yml. Set for this command only, so that running
+    # `jekyll serve -l -H localhost` in a VS Code terminal still works.
+    command: env JEKYLL_ENV=docker jekyll serve -l -H 0.0.0.0 -w --config _config.yml,_config.docker.yml
